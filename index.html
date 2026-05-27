@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoramento</title>
+</head>
+<body>
+    Monitoramento Electron
+    <button onclick="buscarDados()">Buscar informações backend</button>
+
+    <script>
+        function buscarDados() {
+            console.log('1. Entrou dentro da função')
+            window.electronAPI.pegarInfoSistema ()
+        
+        }
+    </script>
+
+
+</body>
+</html>
